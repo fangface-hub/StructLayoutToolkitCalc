@@ -140,3 +140,15 @@ uv run pytest --cov=sltcalc --cov-branch --cov-report=html -q
 ```
 
 Open `htmlcov/index.html` in a browser to inspect uncovered lines and branches.
+
+## API documentation
+
+The [API documentation](https://fangface-hub.github.io/StructLayoutToolkitCalc/) is generated from the Python docstrings with Sphinx and published as HTML, with a downloadable PDF.
+
+To build the HTML and PDF locally, install `uv` and a LaTeX toolchain that includes `latexmk`, then run:
+
+```sh
+bash docs/build.sh
+```
+
+On Windows, run `.\docs\build.ps1` in PowerShell with `uv` and `latexmk` available. The generated site and PDF are placed in `docs/_build/html/`.
