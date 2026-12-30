@@ -64,13 +64,13 @@ class SltEval:
         self.env = env or {}
 
     def eval(self, expr: str) -> any:
-        """Evaluate a mathematical expression in a safe and deterministic
-           manner.
+        """Evaluate a mathematical expression safely and deterministically.
+
         Args:
-            expr (str): The mathematical expression to evaluate.
+            expr: The mathematical expression to evaluate.
 
         Returns:
-            The result of the evaluated expression.
+            The evaluated result.
         """
         return self._eval(_parse(expr))
 
